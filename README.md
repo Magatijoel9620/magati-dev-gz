@@ -1,27 +1,25 @@
 # 🚀 Hempon.dev — Interactive Developer Portfolio
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9FEF00&center=true&vCenter=true&width=750&lines=Welcome+to+Hempon.dev;Software+Engineering+%7C+Product+Development;Building+Digital+Experiences+That+Matter](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=9FEF00\&center=true\&vCenter=true\&width=750\&lines=Welcome+to+Hempon.dev;Software+Engineering+%7C+Product+Development;Building+Digital+Experiences+That+Matter)" alt="Animated introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9FEF00&center=true&vCenter=true&width=750&lines=Welcome+to+Magati.dev;Software+Engineering+%7C+Product+Development;Building+Digital+Experiences+That+Matter" alt="Animated introduction" />
+</p>
 
-\<p align="center">
-&#x20; \*\*An interactive developer portfolio, digital product showcase, and playground for modern web experiences.\*\*
-\</p>
+<p align="center">
+  **An interactive developer portfolio, digital product showcase, and playground for modern web experiences.**
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-Modern_Web-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-Modern_Web-000000?style=for-the-badge\&logo=next.js\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Strictly_Typed-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Strictly_Typed-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Motion-Animations-FF4154?style=for-the-badge](https://img.shields.io/badge/Motion-Animations-FF4154?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-Modern_Web-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-Strictly_Typed-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion-Animations-FF4154?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active_Development-9FEF00?style=flat-square](https://img.shields.io/badge/Status-Active_Development-9FEF00?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Experience-Interactive-8A2BE2?style=flat-square](https://img.shields.io/badge/Experience-Interactive-8A2BE2?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Product_Engineering-blue?style=flat-square](https://img.shields.io/badge/Focus-Product_Engineering-blue?style=flat-square)" />
-\</p>
-
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active_Development-9FEF00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Experience-Interactive-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-Product_Engineering-blue?style=flat-square" />
+</p>
 
 ## ✨ Overview
 
