@@ -229,18 +229,16 @@ It represents an evolving body of work focused on:
 - 🚀 Exploring modern development technologies.
 - 🔗 Connecting products with meaningful user journeys.
 
-**Build with purpose. Design with intention. Ship solutions that matter.**
+Build with purpose. Design with intention. Ship solutions that matter.
 
----
+<p align="center">
+  <strong>Designed & Developed by Joel Magati</strong>
+  <br/>
+  <a href="https://hempongroup.co.ke">Hempon Group</a>
+  ·
+  <a href="https://portfolio.hempongroup.co.ke">Portfolio</a>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Designed & Developed by Joel Hempon\</strong>
-&#x20; \<br/>
-&#x20; \<a href="[https://hempongroup.co.ke](https://hempongroup.co.ke)">Hempon Group\</a>
-&#x20; ·
-&#x20; \<a href="[https://portfolio.hempongroup.co.ke](https://portfolio.hempongroup.co.ke)">Portfolio\</a>
-\</p>
-
-\<p align="center">
-&#x20; \<sub>© Joel Hempon · All rights reserved.\</sub>
-\</p>
+<p align="center">
+  <sub>© Joel Magati · All rights reserved.</sub>
+</p>
