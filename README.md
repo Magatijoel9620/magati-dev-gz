@@ -1,7 +1,7 @@
 🚀 Hempon.dev — Interactive Developer Portfolio
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9FEF00&center=true&vCenter=true&width=750&lines=Welcome+to+Magati.dev;Software+Engineering+%7C+Product+Development;Building+Digital+Experiences+That+Matter" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=9FEF00&center=true&vCenter=true&width=750&lines=Welcome+to+Hempon.dev;Software+Engineering+%7C+Product+Development;Building+Digital+Experiences+That+Matter" alt="Animated introduction" />
 </p>
 
 <p align="center">
