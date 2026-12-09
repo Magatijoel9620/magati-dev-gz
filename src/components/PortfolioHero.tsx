@@ -51,11 +51,11 @@ export default function PortfolioHero() {
           >
             <p className="eyebrow">HEMPON GROUP · Digital products & systems</p>
             <h1 className="display mt-6 max-w-4xl text-[clamp(3.25rem,8.5vw,8.2rem)] font-semibold leading-[.86]">
-              MAKE DIGITAL
+              DIGITAL SOLUTIONS.
               <br />
-              <span className="text-white/72">WORK HARDER</span>
+              <span className="text-white/72">BUILT FOR</span>
               <br />
-              <span className="text-white/24">FOR BUSINESS.</span>
+              <span className="text-white/24">BUSINESS.</span>
             </h1>
             <p className="mt-7 max-w-xl text-base leading-7 text-white/60 md:text-lg">
               We turn real business needs into useful digital products. From
