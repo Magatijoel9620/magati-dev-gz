@@ -13,8 +13,14 @@ export type Project = {
   caseStudyUrl?: string;
   /** Honest portfolio classification; do not imply client delivery for concepts or starter kits. */
   classification?: string;
+  /** Normalized archive filter category; independent of the display classification. */
+  archiveCategory?: "Product" | "Client work" | "Automation" | "Starter" | "Concept" | "Company" | "Website";
   /** Short evidence/status note shown on the project detail page. */
   evidenceNote?: string;
+  /** Published YouTube walkthrough ID, when available. */
+  walkthroughVideoId?: string;
+  /** Human-readable title for the walkthrough. */
+  walkthroughTitle?: string;
   //repositoryUrl?: string;
 };
 
@@ -44,7 +50,10 @@ export const projects: Project[] = [
     slug: "landlord-ledger",
     title: "Landlord Ledger",
     classification: "Hempon product · Property management",
+    archiveCategory: "Product",
     evidenceNote: "Product profile, screenshots and release route are available on this portfolio.",
+    walkthroughVideoId: "pGEMbx726WE",
+    walkthroughTitle: "Landlord Ledger walkthrough",
     description:
       "A modern property management application that helps landlords manage properties, units, tenants, rent, payments, arrears and financial records, while connecting landlords with prospective tenants through an integrated property marketplace.",
 
@@ -95,7 +104,10 @@ The application is built with Flutter and Supabase, combining a modern cross-pla
     slug: "farmora",
     title: "Farmora",
     classification: "Hempon product · Farm management",
+    archiveCategory: "Product",
     evidenceNote: "Product profile, screenshots and release route are available on this portfolio.",
+    walkthroughVideoId: "a8NmxEyLq6s",
+    walkthroughTitle: "Farmora introduction",
     description:
       "A modern farm management application designed to help farm owners and managers manage livestock, inventory, sales, expenses, customers and day-to-day farm operations from one place.",
 
@@ -143,6 +155,7 @@ The application is built with Flutter and Supabase, combining a modern responsiv
     slug: "flutter-invoice-app",
     title: "InvoiceEasy",
     classification: "Hempon product · Business invoicing",
+    archiveCategory: "Product",
     evidenceNote: "Product profile, screenshots and release route are available on this portfolio.",
     description:
       "A cross-platform invoicing application for businesses to manage customers, products and services, invoices, full and partial payments, receipts and financial reports.",
@@ -168,28 +181,30 @@ The application is built with Flutter and Supabase, combining a modern responsiv
     //caseStudyUrl: "/invoice-easy",
     liveUrl: "/invoice-easy",
   },
- {
-slug: "civicforge",
-title: "CivicForge — Political Campaign Website Design",
-classification: "Website design concept · Demo",
-evidenceNote: "An independent concept and demo, not a deployed campaign-management system.",
-description:
-"A responsive website design concept for political candidates to introduce themselves, communicate their priorities, and share campaign updates.",
-longDescription:
- "CivicForge is a web design concept for political campaigns. It focuses on a professional candidate introduction, an easy-to-follow presentation of campaign priorities, public news and announcements, and clear ways for visitors to make contact or follow campaign channels. The responsive design keeps this information accessible on desktop and mobile without presenting the concept as a campaign-management application.",
-  imageUrl: "/election/election_landscape.png",
-  screenshots: ["/election/landscape.png"],
-  tags: [
+  {
+    slug: "civicforge",
+    title: "CivicForge — Political Campaign Website Design",
+    classification: "Website design concept · Demo",
+    archiveCategory: "Concept",
+    evidenceNote: "An independent concept and demo, not a deployed campaign-management system.",
+    description:
+    "A responsive website design concept for political candidates to introduce themselves, communicate their priorities, and share campaign updates.",
+    longDescription:
+    "CivicForge is a web design concept for political campaigns. It focuses on a professional candidate introduction, an easy-to-follow presentation of campaign priorities, public news and announcements, and clear ways for visitors to make contact or follow campaign channels. The responsive design keeps this information accessible on desktop and mobile without presenting the concept as a campaign-management application.",
+    imageUrl: "/election/election_landscape.png",
+    screenshots: ["/election/landscape.png"],
+    tags: [
     "Web Design",
     "Political Campaigns",
     "Responsive Design",
-  ],
-   // Add the live URL when the project is ready to showcase.
-  liveUrl: "https://campaign-demo-ke-ruddy.vercel.app/",
-},
+    ],
+    // Add the live URL when the project is ready to showcase.
+    liveUrl: "https://campaign-demo-ke-ruddy.vercel.app/",
+    },
   {
     slug: "building-devpilot-personal-productivity-app",
     classification: "Independent digital product · Web app",
+    archiveCategory: "Product",
     evidenceNote: "The public product experience is linked separately from this project record.",
 
     title: "DevPilot — Personal Productivity and Project Management App",
@@ -220,6 +235,7 @@ longDescription:
     slug: "clarity-solutions-digital-experience-concept",
     title: "Clarity Solutions — Digital Experience Concept",
     classification: "Unofficial design concept",
+    archiveCategory: "Concept",
     evidenceNote: "Created independently; not commissioned by or affiliated with Clarity Solutions.",
     description:
       "An unofficial creative concept exploring how Clarity Solutions could present its LED, digital signage and AV capabilities through a modern digital experience.",
@@ -240,7 +256,10 @@ longDescription:
     slug: "hempon-group-website",
     title: "HEMPON GROUP - Modern Digital Agency Website",
     classification: "Hempon Group · Company website",
+    archiveCategory: "Company",
     evidenceNote: "The live company website is linked as the public reference.",
+    walkthroughVideoId: "etgBSnB-rlE",
+    walkthroughTitle: "Hempon Group introduction",
     description:
       "A modern, fully responsive website for Hempon Group, designed to showcase its digital products, services, projects, and technology expertise through a polished and engaging user experience.",
     longDescription:
@@ -268,6 +287,7 @@ longDescription:
     slug: "kanyi-j-advocates-website",
     title: "KANYI J & COMPANY ADVOCATES - Law Firm Website Redesign",
     classification: "Client website · Professional services",
+    archiveCategory: "Client work",
     evidenceNote: "The firm public website is linked as the live reference.",
     description:
       "A modern, professional website redesign for Kanyi J & Company Advocates, focused on presenting the firm's services and professional identity through a responsive digital experience.",
@@ -300,6 +320,7 @@ longDescription:
     slug: "config-driven-logistics-website-starter-kit",
     title: "Logistics Website",
     classification: "Reusable website starter · Demo",
+    archiveCategory: "Starter",
     evidenceNote: "The shipment-tracking interface uses sample data, as described in the project brief.",
     description:
       "A production-ready logistics website starter kit featuring shipment tracking, fleet management, service coverage, and a modular configuration system.",
@@ -340,6 +361,7 @@ The project showcases scalable React architecture, reusable components, configur
     slug: "google-apps-script-automation",
     title: "Google Sheets Data Automation",
     classification: "Workflow automation",
+    archiveCategory: "Automation",
     evidenceNote: "The project description documents the spreadsheet automation workflow.",
     description:
       "An advanced Google Apps Script to automate the processing of Google Form data into structured summaries and dynamic charts.",
@@ -364,6 +386,7 @@ The project showcases scalable React architecture, reusable components, configur
     slug: "fintrack-ai",
     title: "FinAI — Business Finance & Inventory Platform",
     classification: "Hempon product · Business finance",
+    archiveCategory: "Product",
     evidenceNote: "This page describes the current business-finance product; older development articles retain their historical context.",
     description:
       "An AI-assisted business finance and inventory platform for tracking income, expenses, sales, stock, invoices, customer balances and business performance.",
@@ -390,6 +413,7 @@ The project showcases scalable React architecture, reusable components, configur
   slug: "church-website-django",
   title: "Church Blog Revival — Modern Church Website",
   classification: "Website project · Portfolio build",
+  archiveCategory: "Website",
   evidenceNote: "No public production URL is listed for this project.",
   description:
     "A modern, responsive church website combining a Next.js frontend with Django-powered content management, a dedicated blog, and an administrator-friendly publishing workflow.",
@@ -420,6 +444,7 @@ The project showcases scalable React architecture, reusable components, configur
     slug: "stayzen-accommodation-booking-app",
     title: "StayZen - Accommodation Booking App",
     classification: "Application concept · Portfolio build",
+    archiveCategory: "Concept",
     evidenceNote: "The project description identifies in-memory development data; no production booking service is claimed.",
     description:
       "A Next.js web application for finding and booking accommodations, with a user-facing app and an admin dashboard.",
@@ -439,6 +464,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "foodie-app-firebase",
+    classification: "Application concept · Portfolio build",
+    archiveCategory: "Concept",
     title: "Foodie App (Firebase Edition)",
     description:
       "A Flutter-based mobile application for browsing restaurant menus and simulating a food order checkout process.",
@@ -458,6 +485,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "flutter-expense-tracker",
+    classification: "Application concept · Portfolio build",
+    archiveCategory: "Concept",
     title: "Flutter Expense Tracker",
     description:
       "A mobile app to track daily expenses with a weekly summary and bar graph.",
@@ -477,6 +506,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "ai-travel-planner",
+    classification: "Application concept · Portfolio build",
+    archiveCategory: "Concept",
     title: "AI Travel Planner",
     description:
       "A web app that generates personalized travel itineraries using generative AI.",
@@ -496,6 +527,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "personal-portfolio",
+    classification: "Portfolio website · Personal build",
+    archiveCategory: "Website",
     title: "HEMPON GROUP - Professional Portfolio",
     description:
       "A modern portfolio website showcasing web development projects, digital solutions, and professional work by Hempon Group.",
@@ -525,6 +558,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "real-time-chat-app",
+    classification: "Application concept · Portfolio build",
+    archiveCategory: "Concept",
     title: "Real-Time Chat App",
     description: "A real-time chat application using WebSockets and React.",
     longDescription:
@@ -546,6 +581,7 @@ The project showcases scalable React architecture, reusable components, configur
     slug: "multi-industry-business-starter-kit",
     title: "Corporate Business Website",
     classification: "Reusable website starter · Demo",
+    archiveCategory: "Starter",
     description:
       "A polished corporate website template with reusable sections, theme controls, responsive navigation, and configurable client content.",
     longDescription:
@@ -562,6 +598,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "law-firm-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Law Firm Website ",
     description:
       "A professional legal-services website featuring practice areas, attorneys, case results, consultation calls-to-action, and client-focused content.",
@@ -583,6 +621,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "medical-clinic-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Medical Clinic Website ",
     description:
       "A healthcare-focused website with departments, doctors, opening hours, insurance information, appointment calls-to-action, and patient resources.",
@@ -602,6 +642,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "school-academy-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "School & Academy Website ",
     description:
       "An education website template for programs, admissions, faculty, events, student life, school information, and prospective-parent engagement.",
@@ -621,6 +663,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "restaurant-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Restaurant Website ",
     description:
       "A rich restaurant website with menu, specials, chef profile, gallery, opening hours, and table reservation sections.",
@@ -645,6 +689,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "hotel-resort-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Hotel & Resort Website ",
     description:
       "A hospitality website featuring rooms, amenities, nearby attractions, guest reviews, booking calls-to-action, and contact information.",
@@ -669,6 +715,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "construction-company-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Construction Company Website ",
     description:
       "A robust construction website showcasing projects, safety standards, equipment, industries served, and quote requests.",
@@ -693,6 +741,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "real-estate-website",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "Real Estate Website ",
     description:
       "A modern property website with listings, advanced search, agent profiles, neighborhood guides, market statistics, and viewing requests.",
@@ -717,6 +767,8 @@ The project showcases scalable React architecture, reusable components, configur
   },
   {
     slug: "ecommerce-storefront",
+    classification: "Industry website starter · Demo",
+    archiveCategory: "Starter",
     title: "eCommerce Storefront ",
     description:
       "A responsive online-store template with products, categories, promotions, best sellers, shopping-focused calls-to-action, and customer support.",
@@ -735,7 +787,10 @@ The project showcases scalable React architecture, reusable components, configur
   },
 ];
 
+export type PostCategory = "Product development" | "Web & digital" | "Engineering & systems" | "Automation & AI";
+
 export type Post = {
+  category: PostCategory;
   slug: string;
   title: string;
   date: string;
@@ -752,6 +807,7 @@ export const posts: Post[] = [
   {
     slug: "building-landlord-ledger-property-management-app",
 
+    category: "Product development",
     title:
       "Landlord Ledger: Bringing Rental Operations Into One Clear Picture",
 
@@ -997,6 +1053,7 @@ That's what made Landlord Ledger one of the more interesting applications I've w
   {
     slug: "building-farmora-farm-management-app",
 
+    category: "Product development",
     title: "Farmora: Making Everyday Farm Operations Easier to Manage",
 
     date: "2026-09-17",
@@ -1383,6 +1440,7 @@ That is what makes Farmora one of the most interesting applications I have worke
   {
     slug: "building-devpilot-personal-productivity-and-project-management-app",
 
+    category: "Product development",
     title:
       "DevPilot: Turning a Busy Workload Into a Clear Plan",
 
@@ -1646,6 +1704,7 @@ That is the direction I want to take DevPilot: a focused, dependable workspace t
   },
   {
   slug: "building-civicforge-political-campaign-platform",
+    category: "Product development",
   title:
     "CivicForge: Building a Digital Platform for Modern Political Campaigns",
 
@@ -1928,6 +1987,7 @@ That is the direction I want to take CivicForge: a reusable digital platform tha
   {
     slug: "building-a-reusable-payment-engine-for-multiple-saas-products",
 
+    category: "Engineering & systems",
     title: "One Payment Backbone, Multiple SaaS Products: Inside My Payment Engine",
 
     date: "2026-10-04",
@@ -2217,6 +2277,7 @@ The next step is continuing to improve provider resilience, reconciliation, obse
   },
   {
     slug: "building-a-cross-platform-invoice-app-with-flutter",
+    category: "Product development",
     title: "InvoiceEasy: A Smarter Way to Create and Manage Invoices",
     date: "2026-09-14",
     excerpt:
@@ -2653,6 +2714,7 @@ The challenge is no longer simply building an invoice screen. It is building the
   {
     slug: "redesigning-kanyi-j-company-advocates-website",
 
+    category: "Web & digital",
     title:
       "Kanyi J & Company Advocates: A More Modern Digital First Impression",
 
@@ -2845,6 +2907,7 @@ A website should not simply look modern. It should help the organization communi
   {
     slug: "building-adoyo-j-company-advocates-digital-presence",
 
+    category: "Web & digital",
     title:
       "Beyond a Website: Giving Adoyo J & Company Advocates a Cohesive Digital Presence",
 
@@ -3134,6 +3197,7 @@ For me, the project was an opportunity to apply a broader approach to digital de
   {
     slug: "designing-clarity-solutions-digital-experience-concept",
 
+    category: "Web & digital",
     title:
       "Clarity Solutions: Turning Visual Technology Into a Clear Online Story",
 
@@ -3459,6 +3523,7 @@ That was the idea behind the Clarity Solutions concept.
   },
   {
     slug: "building-a-config-driven-multi-industry-website-starter-kit",
+    category: "Engineering & systems",
     title:
       "One Foundation, Many Industries: My Config-Driven Website System",
     date: "2026-07-12",
@@ -3596,6 +3661,7 @@ I am no longer only building websites. I am building a system that makes future 
   {
     slug: "building-a-config-driven-logistics-website-starter-kit",
 
+    category: "Web & digital",
     title: "A Logistics Website Built Around the Way Freight Businesses Work",
 
     date: "2026-08-05",
@@ -3790,6 +3856,7 @@ The goal isn't just to build attractive websites—it's to create scalable found
 
   {
     slug: "automating-data-analysis-with-google-apps-script",
+    category: "Automation & AI",
     title: "From Repetitive Spreadsheets to Faster Insights with Google Apps Script",
     date: "2024-08-15",
     excerpt:
@@ -3900,6 +3967,7 @@ Sometimes the best software solution is not a completely new platform. It is a t
 
 {
   slug: "building-a-church-website-with-django",
+    category: "Web & digital",
   title: "Building a Modern Church Website with Next.js and Django",
   date: "2026-10-27",
   excerpt:
@@ -4017,6 +4085,7 @@ The goal is simple: help the church maintain its digital presence, share its sto
 },
   {
     slug: "building-fintrack-ai",
+    category: "Product development",
     title: "FinTrack AI (FINAI): Making Personal Finance Easier to Understand",
     date: "2024-08-05",
     excerpt:
@@ -4131,6 +4200,7 @@ The project reinforced an important idea: AI is most valuable when it helps user
 
   {
     slug: "building-an-expense-tracker-with-flutter",
+    category: "Product development",
     title: "Keeping Spending in Sight: An Expense Tracker Built with Flutter",
     date: "2024-08-02",
     excerpt:
@@ -4228,6 +4298,7 @@ For now, the app succeeds at its original goal: helping users notice where their
 
   {
     slug: "building-a-flutter-food-app-with-firebase",
+    category: "Product development",
     title: "Inside a Flutter Food App: Connecting the Menu, Orders and Firebase",
     date: "2024-07-28",
     excerpt:
@@ -4326,6 +4397,7 @@ The project reinforced a simple principle: every second and every tap matters wh
 
   {
     slug: "developing-a-booking-app-with-nextjs",
+    category: "Product development",
     title: "A Booking Experience That Feels Simple from First Click to Confirmation",
     date: "2024-07-25",
     excerpt:
@@ -4434,6 +4506,7 @@ The project gave me a deeper appreciation for the amount of logic hidden behind 
 
   {
     slug: "building-an-e-commerce-platform-with-nextjs",
+    category: "Product development",
     title: "From Product Browsing to Checkout: An E-Commerce Platform with Next.js",
     date: "2024-07-22",
     excerpt:
@@ -4552,6 +4625,7 @@ The project showed me that the best e-commerce experience is built when complex 
 
   {
     slug: "leveraging-ai-for-travel-planning",
+    category: "Automation & AI",
     title: "Planning the Journey with AI: A More Personal Travel Experience",
     date: "2024-07-10",
     excerpt:
@@ -4660,6 +4734,7 @@ The project demonstrated how AI can make complex planning feel lighter while sti
 
   {
     slug: "designing-my-personal-portfolio",
+    category: "Web & digital",
     title:
       "A Portfolio That Tells the Story Behind the Work",
     date: "2024-06-18",

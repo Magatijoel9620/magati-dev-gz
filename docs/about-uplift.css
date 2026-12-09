@@ -1,0 +1,245 @@
+/* About — 3D work ring */
+.about-work-ring-section {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 2.5rem;
+  overflow: hidden;
+  border-block: 1px solid rgba(255,255,255,.08);
+  padding: 3rem 0;
+}
+
+.about-work-ring-stage {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  height: 25rem;
+  place-items: center;
+  perspective: 1250px;
+  isolation: isolate;
+}
+
+.about-work-ring-stage::before {
+  position: absolute;
+  width: min(78%, 25rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(215,255,101,.085), rgba(215,255,101,.018) 48%, transparent 72%);
+  content: "";
+  pointer-events: none;
+}
+
+.about-work-ring {
+  --ring-depth: 16.5rem;
+  position: relative;
+  width: 12rem;
+  height: 16rem;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.about-work-ring-card {
+  position: absolute;
+  inset: 0;
+  width: 12rem;
+  height: 16rem;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 1rem;
+  background: #101213;
+  backface-visibility: hidden;
+  box-shadow: 0 18px 55px rgba(0,0,0,.34);
+}
+
+.about-work-ring-card-inner {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: inherit;
+  background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.008));
+}
+
+.about-work-ring-media {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: .45rem .45rem 0;
+  overflow: hidden;
+  border-radius: .65rem;
+  background: radial-gradient(circle at 50% 42%, rgba(255,255,255,.075), rgba(255,255,255,.018) 72%);
+}
+
+.about-work-ring-image {
+  object-fit: contain;
+  object-position: center;
+  padding: .35rem;
+}
+
+.about-work-ring-caption {
+  position: relative;
+  flex: 0 0 auto;
+  padding: .8rem .75rem .9rem;
+  background: linear-gradient(180deg, rgba(16,18,19,.72), #101213 35%);
+}
+
+.about-work-ring-caption::before {
+  position: absolute;
+  top: 0;
+  left: .75rem;
+  width: 1.5rem;
+  height: 1px;
+  background: rgba(215,255,101,.65);
+  content: "";
+}
+
+.about-work-ring-caption span {
+  display: block;
+  overflow: hidden;
+  color: rgba(255,255,255,.84);
+  font-size: .65rem;
+  font-weight: 550;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* About — skills and expertise */
+.skills-expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem;
+}
+
+.skills-expertise-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,.095);
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.012) 65%);
+  transition: border-color .3s ease, background .3s ease, transform .3s ease;
+}
+
+.skills-expertise-card::after {
+  position: absolute;
+  top: -4.5rem;
+  right: -4.5rem;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  background: rgba(215,255,101,.055);
+  filter: blur(2.5rem);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .35s ease;
+}
+
+.skills-expertise-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(215,255,101,.24);
+  background: linear-gradient(145deg, rgba(215,255,101,.045), rgba(255,255,255,.015) 65%);
+}
+
+.skills-expertise-card:hover::after { opacity: 1; }
+
+.skills-expertise-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.4rem;
+}
+
+.skills-expertise-number {
+  color: rgba(215,255,101,.76);
+  font-size: .72rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: .16em;
+}
+
+.skills-expertise-mark {
+  width: 2rem;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(215,255,101,.7), rgba(215,255,101,0));
+}
+
+.skills-expertise-title {
+  color: rgba(255,255,255,.94);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+
+.skills-expertise-description {
+  max-width: 28rem;
+  min-height: 2.8rem;
+  margin-top: .55rem;
+  color: rgba(255,255,255,.49);
+  font-size: .78rem;
+  line-height: 1.65;
+}
+
+.skills-expertise-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.2rem;
+}
+
+.skills-expertise-tag {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  padding: .4rem .7rem;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 999px;
+  background: rgba(255,255,255,.025);
+  color: rgba(255,255,255,.72);
+  font-size: .7rem;
+  line-height: 1.2;
+  transition: border-color .25s ease, color .25s ease, background .25s ease;
+}
+
+.skills-expertise-card:hover .skills-expertise-tag {
+  border-color: rgba(255,255,255,.13);
+}
+
+@media (min-width: 1024px) {
+  .about-work-ring-section { gap: 3rem; padding-block: 3.5rem; }
+  .about-work-ring-stage { height: 27rem; }
+}
+
+@media (max-width: 767px) {
+  .skills-expertise-description { min-height: 0; }
+}
+
+@media (max-width: 639px) {
+  .about-work-ring-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .5rem;
+    padding-block: 2rem;
+  }
+  .about-work-ring-copy { max-width: 34rem; }
+  .about-work-ring-stage { height: 19rem; perspective: 900px; }
+  .about-work-ring { --ring-depth: 11rem; width: 8rem; height: 11rem; }
+  .about-work-ring-card { width: 8rem; height: 11rem; border-radius: .85rem; }
+  .about-work-ring-media { margin: .35rem .35rem 0; }
+  .about-work-ring-caption { padding: .65rem .6rem .7rem; }
+  .about-work-ring-caption span { font-size: .58rem; }
+  .skills-expertise-grid { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .skills-expertise-card { padding: 1.25rem; }
+  .skills-expertise-card-top { margin-bottom: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-work-ring { transform: rotateY(-18deg); }
+  .skills-expertise-card,
+  .skills-expertise-card::after,
+  .skills-expertise-tag { transition: none !important; }
+  .skills-expertise-card:hover { transform: none; }
+}
