@@ -208,6 +208,7 @@ html{scroll-padding-top:6.5rem}body{min-width:320px}a,button,input,select,textar
   border-radius: 1.55rem;
   background: #101213;
 }
+.selected-work-media img { object-fit: contain; }
 .selected-work-featured .selected-work-media { aspect-ratio: 1.55 / 1; }
 .selected-work-classification {
   position: absolute;
@@ -269,6 +270,9 @@ html{scroll-padding-top:6.5rem}body{min-width:320px}a,button,input,select,textar
   .selected-work-grid { gap: 1.35rem; }
   .selected-work-media { border-radius: 1.8rem; }
   .selected-work-featured .selected-work-media { aspect-ratio: 2.35 / 1; }
+}
+@media (max-width: 799px) {
+  .selected-work-media { width: 100%; }
 }
 
 /* Phase 1 — Magic Bento-inspired capability cards, adapted to the existing brand. */
