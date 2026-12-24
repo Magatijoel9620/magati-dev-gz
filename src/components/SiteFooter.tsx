@@ -11,7 +11,7 @@ const socials = [
 
 export default function SiteFooter() {
   return (
-    <footer className="relative isolate overflow-hidden rounded-t-[2.25rem] border-x border-t border-white/10 bg-[linear-gradient(180deg,#101314_0%,#08090a_34%)]">
+    <footer className="grid-noise portfolio-footer-frame relative isolate overflow-hidden border-x border-t border-white/10 bg-[linear-gradient(180deg,#101314_0%,#08090a_34%)]">
       {/* Subtle lime glow from the right */}
       <div
         aria-hidden="true"
@@ -68,7 +68,7 @@ export default function SiteFooter() {
             </a>
           </div>
 
-        
+
 
 {/* Navigation and social links */}
 <div className="grid w-full max-w-md grid-cols-2 gap-12 text-center lg:max-w-none lg:text-left">
@@ -77,7 +77,7 @@ export default function SiteFooter() {
       Explore
     </p>
 
-    <div className="grid justify-items-center gap-4 text-[18px] text-white/60 lg:justify-items-start lg:text-[20px]">
+    <div className="portfolio-footer-links grid justify-items-center gap-4 text-[18px] text-white/60 lg:justify-items-start lg:text-[20px]">
       <Link href="/#work" className="ui-btn-text">
         Selected work
       </Link>
@@ -101,7 +101,7 @@ export default function SiteFooter() {
       Connect
     </p>
 
-    <div className="grid justify-items-center gap-4 text-[18px] text-white/60 lg:justify-items-start lg:text-[20px]">
+    <div className="portfolio-footer-links grid justify-items-center gap-4 text-[18px] text-white/60 lg:justify-items-start lg:text-[20px]">
       {socials.map(([name, url]) => (
         <a
           key={name}

@@ -24,10 +24,10 @@ export default function EditorialSection() {
             <Image src={featured.imageUrl} alt={`${featured.title} cover`} fill sizes="(max-width: 1024px) 92vw, 58vw" className="-z-20 object-cover transition duration-700 group-hover:scale-[1.035]" />
             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/55 to-black/5" />
             <div className="mt-auto w-full p-6 sm:p-9">
-              <div className="flex flex-wrap items-center gap-2 text-[9px] uppercase tracking-[.14em] text-white/65"><span className="rounded-full border border-white/20 bg-black/25 px-3 py-1.5 backdrop-blur">Featured insight</span><span>{featured.category}</span></div>
+              <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[.08em] text-white/75"><span className="rounded-full border border-white/20 bg-black/25 px-3 py-1.5 backdrop-blur">Featured insight</span><span>{featured.category}</span></div>
               <h3 className="display mt-5 max-w-3xl text-3xl font-semibold leading-[.98] text-white sm:text-4xl md:text-5xl">{featured.title}</h3>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-white/65 sm:text-base">{featured.excerpt}</p>
-              <p className="mono mt-6 text-[9px] uppercase tracking-[.14em] text-white/45">{formatPostDate(featured.date)} <span className="px-1.5">·</span> {featured.readingTime} min read</p>
+              <p className="mono mt-6 text-xs uppercase tracking-[.08em] text-white/60">{formatPostDate(featured.date)} <span className="px-1.5">·</span> {featured.readingTime} min read</p>
             </div>
           </Link>
 
@@ -36,9 +36,9 @@ export default function EditorialSection() {
               <Link key={post.slug} href={`/posts/${post.slug}`} className="editorial-supporting-card group grid min-h-44 grid-cols-[7rem_minmax(0,1fr)] overflow-hidden rounded-[1.4rem] border border-white/10 bg-[#101213] transition hover:border-white/20 sm:grid-cols-[8.5rem_minmax(0,1fr)] lg:min-h-0 lg:grid-cols-[8.5rem_minmax(0,1fr)]">
                 <div className="relative min-h-full overflow-hidden bg-white/[.03]"><Image src={post.imageUrl} alt="" fill sizes="136px" className="object-cover transition duration-700 group-hover:scale-105" /></div>
                 <div className="flex min-w-0 flex-col justify-center p-4 sm:p-5">
-                  <p className="mono text-[8px] uppercase tracking-[.12em] text-white/38">{post.category} <span className="px-1">·</span> {post.readingTime} min</p>
+                  <p className="mono text-xs uppercase tracking-[.08em] text-white/55">{post.category} <span className="px-1">·</span> {post.readingTime} min</p>
                   <h3 className="mt-2 line-clamp-3 text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{post.title}</h3>
-                  <span className="mt-3 text-xs text-white/45">Read insight ↗</span>
+                  <span className="mt-3 text-sm text-white/60">Read insight ↗</span>
                 </div>
               </Link>
             ))}

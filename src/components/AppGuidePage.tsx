@@ -54,7 +54,7 @@ export default function AppGuidePage({ app }: { app: AppDefinition }) {
   return (
     <main className="grid-noise min-h-screen pt-28">
       <div className="container py-12 md:py-20">
-        <Link href={`/${app.slug}`} className="mono text-[10px] uppercase tracking-[.2em] text-white/35 hover:text-white">← Back to {app.name}</Link>
+        <Link href={`/${app.slug}`} className="mono text-sm uppercase tracking-[.12em] text-white/55 hover:text-white">← Back to {app.name}</Link>
         <header className="mt-10 max-w-4xl">
           <p className="eyebrow">{app.slug === "civicforge" ? "Website design guide" : "User guide"} · {app.name}</p>
           <h1 className="display mt-4 text-6xl font-semibold leading-[.86] md:text-8xl">
@@ -78,7 +78,7 @@ export default function AppGuidePage({ app }: { app: AppDefinition }) {
           {steps.map((step) => (
             <article key={step.title} className="grid gap-5 rounded-[1.5rem] border border-white/10 bg-[#101213] p-6 md:grid-cols-[100px_1fr] md:p-8">
               <div className="pt-1"><span aria-hidden="true" className="block h-px w-10 bg-[#d7ff65]/60" /></div>
-              <div><h2 className="text-xl font-medium md:text-2xl">{step.title}</h2><p className="mt-3 max-w-3xl text-sm leading-7 text-white/45">{step.body}</p></div>
+              <div><h2 className="text-xl font-medium md:text-2xl">{step.title}</h2><p className="mt-3 max-w-3xl text-base leading-7 text-white/60">{step.body}</p></div>
             </article>
           ))}
         </section>

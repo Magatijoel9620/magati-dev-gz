@@ -34,7 +34,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       <div className="container max-w-6xl pb-10 pt-10">
         <Link
           href="/services"
-          className="inline-flex items-center gap-2 text-xs uppercase tracking-[.15em] text-white/40 transition hover:text-[#d7ff65]"
+          className="inline-flex items-center gap-2 text-sm uppercase tracking-[.1em] text-white/60 transition hover:text-[#d7ff65]"
         >
           ← All services
         </Link>

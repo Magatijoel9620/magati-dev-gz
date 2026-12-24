@@ -114,7 +114,7 @@ export default function ProjectCoverflow() {
         </div>
         <div className="project-coverflow-controls">
           <button type="button" onClick={() => move(-1)} aria-label="Previous featured project" className="ui-btn-icon">‹</button>
-          <span aria-live="polite" className="mono text-[10px] tracking-[.16em] text-white/45">{String(activeIndex + 1).padStart(2, "0")} / {String(featuredProjects.length).padStart(2, "0")}</span>
+          <span aria-live="polite" className="mono text-xs tracking-[.1em] text-white/60">{String(activeIndex + 1).padStart(2, "0")} / {String(featuredProjects.length).padStart(2, "0")}</span>
           <button type="button" onClick={() => move(1)} aria-label="Next featured project" className="ui-btn-icon">›</button>
         </div>
       </div>
@@ -159,7 +159,7 @@ export default function ProjectCoverflow() {
 
       <div className="project-coverflow-caption">
         <div aria-live="polite">
-          <p className="mono text-[9px] uppercase tracking-[.16em] text-white/35">{activeProject.classification ?? "Selected project"}</p>
+          <p className="mono text-xs uppercase tracking-[.1em] text-white/55">{activeProject.classification ?? "Selected project"}</p>
           <p className="mt-1 text-sm text-white/70">{activeProject.title}</p>
         </div>
         <div className="project-coverflow-dots" aria-label="Choose featured project">

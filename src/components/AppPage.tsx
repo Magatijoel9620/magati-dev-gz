@@ -16,7 +16,7 @@ export default function AppPage({ app }: { app: AppDefinition }) {
       <div className="container py-10 md:py-16">
         <Link
           href="/apps"
-          className="mono text-[10px] uppercase tracking-[.2em] text-white/35 transition hover:text-white"
+          className="mono text-sm uppercase tracking-[.12em] text-white/55 transition hover:text-white"
         >
           ← Products & applications
         </Link>
@@ -59,15 +59,15 @@ export default function AppPage({ app }: { app: AppDefinition }) {
               )}
             </div>
             <div className="mt-8 flex flex-wrap gap-2">
-              <span className="rounded-full border border-[#d7ff65]/25 bg-[#d7ff65]/[.04] px-3 py-2 text-[10px] uppercase tracking-[.12em] text-[#d7ff65]/80">
+              <span className="rounded-full border border-[#d7ff65]/25 bg-[#d7ff65]/[.04] px-3 py-2 text-xs font-medium uppercase tracking-[.08em] text-[#d7ff65]/90">
                 {app.availabilityLabel}
               </span>
               {app.version && (
-                <span className="rounded-full border border-white/10 px-3 py-2 text-[10px] uppercase tracking-[.12em] text-white/45">
+                <span className="rounded-full border border-white/10 px-3 py-2 text-xs uppercase tracking-[.06em] text-white/60">
                   Release {app.version}
                 </span>
               )}
-              <span className="rounded-full border border-white/10 px-3 py-2 text-[10px] uppercase tracking-[.12em] text-white/45">
+              <span className="rounded-full border border-white/10 px-3 py-2 text-xs uppercase tracking-[.06em] text-white/60">
                 {app.platform}
               </span>
             </div>
@@ -84,7 +84,7 @@ export default function AppPage({ app }: { app: AppDefinition }) {
             />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent p-6 pt-20">
               <p className="text-sm font-medium text-white">{app.name}</p>
-              <p className="mt-1 text-xs text-white/55">{app.accent}</p>
+              <p className="mt-1 text-sm text-white/65">{app.accent}</p>
             </div>
           </div>
         </section>

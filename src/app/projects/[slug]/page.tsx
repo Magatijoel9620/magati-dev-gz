@@ -35,7 +35,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   return (
     <main className="grid-noise min-h-screen pt-28">
       <div className="container py-10 md:py-16">
-        <Link href="/projects" className="mono text-[10px] uppercase tracking-[.2em] text-white/35 transition hover:text-white">
+        <Link href="/projects" className="mono text-sm uppercase tracking-[.12em] text-white/55 transition hover:text-white">
           ← Projects & case studies
         </Link>
 
@@ -49,7 +49,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </div>
           <div className="flex flex-wrap gap-2 lg:justify-end">
             {project.tags.filter(Boolean).map((tag) => (
-              <span key={tag} className="rounded-full border border-white/10 bg-white/[.025] px-3 py-2 text-[10px] uppercase tracking-[.1em] text-white/45">{tag}</span>
+              <span key={tag} className="rounded-full border border-white/10 bg-white/[.025] px-3 py-2 text-xs uppercase tracking-[.06em] text-white/60">{tag}</span>
             ))}
           </div>
         </header>
@@ -86,20 +86,20 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <p className="eyebrow">Project record</p>
             <dl className="mt-6 space-y-5">
               <div>
-                <dt className="text-[10px] uppercase tracking-[.16em] text-white/30">Classification</dt>
+                <dt className="text-xs uppercase tracking-[.08em] text-white/50">Classification</dt>
                 <dd className="mt-1 text-sm text-white/80">{project.classification ?? "Portfolio project"}</dd>
               </div>
               <div>
-                <dt className="text-[10px] uppercase tracking-[.16em] text-white/30">Project area</dt>
+                <dt className="text-xs uppercase tracking-[.08em] text-white/50">Project area</dt>
                 <dd className="mt-1 text-sm text-white/70">{project.archiveCategory ?? "General"}</dd>
               </div>
               <div>
-                <dt className="text-[10px] uppercase tracking-[.16em] text-white/30">Technology & scope</dt>
+                <dt className="text-xs uppercase tracking-[.08em] text-white/50">Technology & scope</dt>
                 <dd className="mt-1 text-sm leading-6 text-white/60">{project.tags.filter(Boolean).join(" · ")}</dd>
               </div>
               {project.evidenceNote && (
                 <div className="border-t border-white/10 pt-5">
-                  <dt className="text-[10px] uppercase tracking-[.16em] text-white/30">Reference & evidence</dt>
+                  <dt className="text-xs uppercase tracking-[.08em] text-white/50">Reference & evidence</dt>
                   <dd className="mt-2 text-sm leading-6 text-white/50">{project.evidenceNote}</dd>
                 </div>
               )}
@@ -162,7 +162,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </section>
         )}
 
-        <p className="mt-10 text-[11px] leading-5 text-white/30">Project descriptions and visuals are portfolio references. No performance figures or business outcomes are implied unless explicitly documented.</p>
+        <p className="mt-10 text-sm leading-6 text-white/50">Project descriptions and visuals are portfolio references. No performance figures or business outcomes are implied unless explicitly documented.</p>
       </div>
     </main>
   );

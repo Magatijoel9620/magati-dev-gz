@@ -14,11 +14,11 @@ export default function ProjectsPage() {
   return (
     <main className="container py-16 md:py-24">
       <header className="max-w-5xl border-b border-white/10 pb-10">
-        <Link href="/" className="text-xs uppercase tracking-[.18em] text-white/35 transition-colors hover:text-white">← Back home</Link>
+        <Link href="/" className="text-sm uppercase tracking-[.1em] text-white/60 transition-colors hover:text-white">← Back home</Link>
         <p className="eyebrow mt-12">Projects & case studies</p>
         <h1 className="display mt-4 text-5xl font-semibold leading-[.9] sm:text-7xl">A record of the systems, products and experiences we build.</h1>
         <p className="mt-6 max-w-2xl text-base leading-7 text-white/55">Explore product builds, client websites, automation work, reusable website starters and independent concepts. Each project is labelled by its type so you can distinguish a live product from a demo or design exploration.</p>
-        <div className="mt-6 flex flex-wrap gap-2 text-[10px] uppercase tracking-[.14em] text-white/40">
+        <div className="mt-6 flex flex-wrap gap-2 text-xs uppercase tracking-[.08em] text-white/55">
           <span className="rounded-full border border-white/10 px-3 py-2">{projects.length} documented projects</span>
           <span className="rounded-full border border-white/10 px-3 py-2">Products & apps</span>
           <span className="rounded-full border border-white/10 px-3 py-2">Client & website work</span>

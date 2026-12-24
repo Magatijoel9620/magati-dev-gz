@@ -89,7 +89,7 @@ export function Capabilities() {
                 className="magic-bento-card group"
               >
                 <div className="flex items-center justify-between">
-                  <span className="mono text-[10px] tracking-[.2em] text-white/35">
+                  <span className="mono text-sm tracking-[.1em] text-white/60">
                     Explore service
                   </span>
                   <span aria-hidden="true" className="magic-bento-arrow">
@@ -115,7 +115,7 @@ export function Capabilities() {
           {stack.map((item) => (
             <span
               key={item}
-              className="rounded-full border border-white/10 px-3 py-2 text-[10px] uppercase tracking-[.12em] text-white/38"
+              className="rounded-full border border-white/10 px-3 py-2 text-xs uppercase tracking-[.06em] text-white/55"
             >
               {item}
             </span>

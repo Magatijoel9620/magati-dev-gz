@@ -10,7 +10,7 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
       <div className="container py-12 md:py-20">
         <Link
           href={`/${app.slug}`}
-          className="mono text-[10px] uppercase tracking-[.2em] text-white/35 transition hover:text-white"
+          className="mono text-sm uppercase tracking-[.12em] text-white/55 transition hover:text-white"
         >
           ← Back to {app.name}
         </Link>
@@ -31,9 +31,9 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
                 href={app.downloadUrl}
                 className="ui-btn-primary group rounded-[1.4rem] bg-[#d7ff65] p-5 text-black"
               >
-                <span className="mono text-[9px] uppercase tracking-[.18em] opacity-60">ANDROID APP</span>
+                <span className="mono text-[11px] font-semibold uppercase tracking-[.12em] opacity-75">ANDROID APP</span>
                 <span className="mt-3 block text-lg font-semibold">Download APK ↓</span>
-                <span className="mt-1 block text-xs opacity-65">Latest Release</span>
+                <span className="mt-1 block text-sm opacity-75">Latest release</span>
               </a>
 
               {hasPWA && (
@@ -43,9 +43,9 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
                   rel="noopener noreferrer"
                   className="ui-btn-secondary group rounded-[1.4rem] border border-white/15 bg-white/[.04] p-5 text-white"
                 >
-                  <span className="mono text-[9px] uppercase tracking-[.18em] text-white/40">WEB APP</span>
+                  <span className="mono text-[11px] font-semibold uppercase tracking-[.12em] text-white/55">WEB APP</span>
                   <span className="mt-3 block text-lg font-medium">Open web app ↗</span>
-                  <span className="mt-1 block text-xs text-white/45">No APK required</span>
+                  <span className="mt-1 block text-sm text-white/60">No APK required</span>
                 </a>
               )}
             </div>
@@ -84,7 +84,7 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
             />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-6 pt-16">
               <p className="text-sm font-medium text-white">{app.name}</p>
-              <p className="mt-1 text-xs text-white/65">Official Hempon Group release</p>
+              <p className="mt-1 text-sm text-white/70">Official Hempon Group release</p>
             </div>
           </div>
         </section>
@@ -109,11 +109,11 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
                 <div key={title}>
                   <span aria-hidden="true" className="mb-3 block h-px w-8 bg-[#d7ff65]/65" />
                   <h3 className="mt-2 text-sm font-medium text-white">{title}</h3>
-                  <p className="mt-1 text-xs leading-6 text-white/45">{body}</p>
+                  <p className="mt-1 text-sm leading-6 text-white/55">{body}</p>
                 </div>
               ))}
             </div>
-            <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-6 text-white/40">
+            <p className="mt-5 border-t border-white/10 pt-4 text-sm leading-6 text-white/55">
               Android may ask permission to install apps from your browser. Only
               continue if you intended to download this release and trust its source.
             </p>
@@ -150,7 +150,7 @@ export default function AppDownloadPage({ app }: { app: AppDefinition }) {
                   <div key={title} className="rounded-[1.4rem] border border-white/10 bg-[#101213] p-5">
                     <span aria-hidden="true" className="mb-3 block h-px w-8 bg-[#d7ff65]/65" />
                     <h3 className="mt-5 text-sm font-medium">{title}</h3>
-                    <p className="mt-2 text-xs leading-6 text-white/45">{body}</p>
+                    <p className="mt-2 text-sm leading-6 text-white/55">{body}</p>
                   </div>
                 ))}
               </div>

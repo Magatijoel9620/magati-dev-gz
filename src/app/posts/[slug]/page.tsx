@@ -155,10 +155,10 @@ export default async function PostPage({ params }: Props) {
   return (
     <main className="grid-noise min-h-screen pb-24 pt-28 md:pb-32 md:pt-36">
       <div className="container max-w-6xl">
-        <Link href="/posts" className="inline-flex items-center gap-2 text-xs uppercase tracking-[.16em] text-white/45 transition hover:text-white">← All insights</Link>
+        <Link href="/posts" className="inline-flex items-center gap-2 text-sm uppercase tracking-[.1em] text-white/60 transition hover:text-white">← All insights</Link>
         <article>
           <header className="mx-auto mt-8 max-w-4xl">
-            <div className="flex flex-wrap items-center gap-2 text-[9px] uppercase tracking-[.14em] text-white/45">
+            <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[.08em] text-white/60">
               <span className="rounded-full border border-[#d7ff65]/25 bg-[#d7ff65]/[.06] px-3 py-1.5 text-[#d7ff65]">{post.category}</span>
               <span>{formatPostDate(post.date)}</span><span aria-hidden="true">·</span><span>{readingTime} min read</span>
             </div>
@@ -184,8 +184,8 @@ export default async function PostPage({ params }: Props) {
 
         <section className="mx-auto mt-16 max-w-5xl border-y border-white/10 py-7" aria-label="Article navigation">
           <div className="grid gap-5 sm:grid-cols-2">
-            <div>{newerPost ? <Link href={`/posts/${newerPost.slug}`} className="group block rounded-2xl p-4 transition hover:bg-white/[.035]"><span className="eyebrow">Newer article</span><span className="mt-3 block text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{newerPost.title}</span><span className="mt-3 block text-xs text-white/40">← Previous in the archive</span></Link> : <p className="p-4 text-sm text-white/35">You’re at the latest article.</p>}</div>
-            <div className="sm:text-right">{olderPost ? <Link href={`/posts/${olderPost.slug}`} className="group block rounded-2xl p-4 transition hover:bg-white/[.035]"><span className="eyebrow">Older article</span><span className="mt-3 block text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{olderPost.title}</span><span className="mt-3 block text-xs text-white/40">Continue reading →</span></Link> : <p className="p-4 text-sm text-white/35">You’ve reached the beginning of the archive.</p>}</div>
+            <div>{newerPost ? <Link href={`/posts/${newerPost.slug}`} className="group block rounded-2xl p-4 transition hover:bg-white/[.035]"><span className="eyebrow">Newer article</span><span className="mt-3 block text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{newerPost.title}</span><span className="mt-3 block text-sm text-white/55">← Previous in the archive</span></Link> : <p className="p-4 text-sm text-white/35">You’re at the latest article.</p>}</div>
+            <div className="sm:text-right">{olderPost ? <Link href={`/posts/${olderPost.slug}`} className="group block rounded-2xl p-4 transition hover:bg-white/[.035]"><span className="eyebrow">Older article</span><span className="mt-3 block text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{olderPost.title}</span><span className="mt-3 block text-sm text-white/55">Continue reading →</span></Link> : <p className="p-4 text-sm text-white/35">You’ve reached the beginning of the archive.</p>}</div>
           </div>
         </section>
 
@@ -195,7 +195,7 @@ export default async function PostPage({ params }: Props) {
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {relatedPosts.map((item) => {
                 const summary = getPostSummary(item);
-                return <Link key={item.slug} href={`/posts/${item.slug}`} className="group rounded-2xl border border-white/10 bg-[#101213] p-5 transition hover:border-white/20"><span className="text-[9px] uppercase tracking-[.13em] text-white/35">{item.category} · {summary.readingTime} min read</span><h3 className="mt-3 text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{item.title}</h3><p className="mt-3 line-clamp-2 text-sm leading-6 text-white/45">{item.excerpt}</p></Link>;
+                return <Link key={item.slug} href={`/posts/${item.slug}`} className="group rounded-2xl border border-white/10 bg-[#101213] p-5 transition hover:border-white/20"><span className="text-xs uppercase tracking-[.08em] text-white/55">{item.category} · {summary.readingTime} min read</span><h3 className="mt-3 text-base font-medium leading-snug text-white transition group-hover:text-[#d7ff65]">{item.title}</h3><p className="mt-3 line-clamp-2 text-sm leading-6 text-white/45">{item.excerpt}</p></Link>;
               })}
             </div>
           </section>

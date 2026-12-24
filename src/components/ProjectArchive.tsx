@@ -130,7 +130,7 @@ export default function ProjectArchive() {
                       <span key={tag} className="archive-tag">{tag}</span>
                     ))}
                   </div>
-                  <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-[10px] uppercase tracking-[.13em] text-white/35">
+                  <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3 text-sm uppercase tracking-[.08em] text-white/55">
                     <span>{project.archiveCategory ?? "Project"}</span>
                     <span className="text-white/60 transition-colors group-hover:text-[#d7ff65]">View case study ↗</span>
                   </div>
@@ -142,7 +142,7 @@ export default function ProjectArchive() {
         </div>
       ) : (
         <div className="archive-empty">
-          <span className="mono text-[10px] uppercase tracking-[.2em] text-[#d7ff65]/65">No matches</span>
+          <span className="mono text-xs uppercase tracking-[.12em] text-[#d7ff65]/80">No matches</span>
           <h2 className="mt-3 text-2xl font-medium">Nothing in this view yet.</h2>
           <p className="mt-2 text-sm text-white/45">Try another category or a broader search term.</p>
           <button type="button" onClick={() => { setActiveFilter("All"); setQuery(""); }} className="ui-btn-secondary mt-6 rounded-full border border-white/15 px-5 py-2.5 text-sm text-white/75">Reset filters</button>

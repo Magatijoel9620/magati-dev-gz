@@ -83,7 +83,7 @@ export default function PortfolioHero() {
                 Start a project ↗
               </a>
             </div>
-            <div className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-white/40">
+            <div className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/60">
               <span>
                 <i
                   aria-hidden="true"
@@ -153,7 +153,7 @@ export default function PortfolioHero() {
             </motion.div>
           </div>
         </div>
-        <div className="flex items-center gap-3 pb-2 text-[10px] uppercase tracking-[.28em] text-white/30">
+        <div className="flex items-center gap-3 pb-2 text-xs uppercase tracking-[.16em] text-white/50">
           <span className="h-px w-10 bg-white/15" />
           See what we build
         </div>

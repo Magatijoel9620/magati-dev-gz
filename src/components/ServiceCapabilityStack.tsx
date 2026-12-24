@@ -100,7 +100,7 @@ export default function ServiceCapabilityStack() {
                   </p>
                 </div>
                 <div className="service-stack-aside">
-                  <p className="mono text-[10px] uppercase tracking-[.16em] text-white/35">
+                  <p className="mono text-xs uppercase tracking-[.1em] text-white/55">
                     A useful outcome
                   </p>
                   <p className="mt-3 text-sm leading-6 text-white/65">

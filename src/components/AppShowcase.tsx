@@ -36,33 +36,33 @@ export default function AppShowcase() {
                 <div className="relative aspect-[1.6] overflow-hidden border-b border-white/10">
                   <Image src={app.image} alt={`${app.name} application preview`} fill sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw" className="object-cover transition duration-700 group-hover:scale-[1.035]" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/10" />
-                  <span className="absolute left-4 top-4 rounded-full border border-white/15 bg-black/40 px-3 py-1.5 text-[9px] uppercase tracking-[.16em] text-white/65 backdrop-blur-md">{app.kicker}</span>
-                  <span className="absolute bottom-4 left-5 text-xs text-white/80">View product ↗</span>
+                  <span className="absolute left-4 top-4 rounded-full border border-white/15 bg-black/40 px-3 py-1.5 text-xs font-semibold uppercase tracking-[.1em] text-white/75 backdrop-blur-md">{app.kicker}</span>
+                  <span className="absolute bottom-4 left-5 text-sm text-white/85">View product ↗</span>
                 </div>
                 <div className="p-6">
                   <div className="flex items-start justify-between gap-4">
                     <div>
-                      <p className="mono text-[9px] uppercase tracking-[.18em] text-[#d7ff65]/70">{app.accent}</p>
+                      <p className="mono text-xs uppercase tracking-[.12em] text-[#d7ff65]/80">{app.accent}</p>
                       <h3 className="mt-2 text-2xl font-medium text-white">{app.name}</h3>
                     </div>
                     <span aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-[#d7ff65]/80" />
                   </div>
                   <p className="mt-4 text-sm leading-6 text-white/45">{app.description}</p>
                   <div className="mt-5 flex flex-wrap gap-2">
-                    <span className="rounded-full border border-[#d7ff65]/20 bg-[#d7ff65]/[.04] px-3 py-1.5 text-[9px] uppercase tracking-[.1em] text-[#d7ff65]/75">{app.availabilityLabel}</span>
-                    {app.version && <span className="rounded-full border border-white/10 px-3 py-1.5 text-[9px] text-white/40">v{app.version}</span>}
-                    {app.introVideoId && <span className="rounded-full border border-white/10 px-3 py-1.5 text-[9px] text-white/45">Intro video</span>}
+                    <span className="rounded-full border border-[#d7ff65]/20 bg-[#d7ff65]/[.04] px-3 py-1.5 text-xs font-medium uppercase tracking-[.06em] text-[#d7ff65]/85">{app.availabilityLabel}</span>
+                    {app.version && <span className="rounded-full border border-white/10 px-3 py-1.5 text-xs text-white/55">v{app.version}</span>}
+                    {app.introVideoId && <span className="rounded-full border border-white/10 px-3 py-1.5 text-xs text-white/60">Intro video</span>}
                   </div>
                 </div>
               </Link>
               <div className="flex items-center justify-between gap-3 border-t border-white/10 px-6 py-4">
-                <Link href={app.guideUrl} className="text-xs text-white/50 transition hover:text-white">User guide ↗</Link>
+                <Link href={app.guideUrl} className="text-sm text-white/65 transition hover:text-white">User guide ↗</Link>
                 {app.downloadUrl ? (
-                  <Link href={`/${app.slug}/download`} className="text-xs text-white/50 transition hover:text-white">Download ↗</Link>
+                  <Link href={`/${app.slug}/download`} className="text-sm text-white/65 transition hover:text-white">Download ↗</Link>
                 ) : app.webUrl ? (
-                  <a href={app.webUrl} target="_blank" rel="noreferrer" className="text-xs text-white/50 transition hover:text-white">Open experience ↗</a>
+                  <a href={app.webUrl} target="_blank" rel="noreferrer" className="text-sm text-white/65 transition hover:text-white">Open experience ↗</a>
                 ) : (
-                  <Link href={`/${app.slug}`} className="text-xs text-white/50 transition hover:text-white">Explore ↗</Link>
+                  <Link href={`/${app.slug}`} className="text-sm text-white/65 transition hover:text-white">Explore ↗</Link>
                 )}
               </div>
             </motion.article>

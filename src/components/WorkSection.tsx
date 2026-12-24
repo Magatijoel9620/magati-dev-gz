@@ -61,7 +61,7 @@ export default function WorkSection() {
                   <span className="selected-work-classification">{project.classification ?? "Selected project"}</span>
                   <div className="selected-work-copy">
                     <div className="min-w-0">
-                      <p className="mono truncate text-[8px] uppercase tracking-[.18em] text-white/48 sm:text-[9px]">{project.tags.slice(0, 3).join(" · ")}</p>
+                      <p className="mono truncate text-xs uppercase tracking-[.1em] text-white/65">{project.tags.slice(0, 3).join(" · ")}</p>
                       <h3 className="mt-2 line-clamp-2 text-lg font-medium leading-tight sm:text-2xl md:text-3xl">{project.title}</h3>
                       <p className="mt-2 hidden max-w-2xl text-sm leading-6 text-white/55 md:block">{project.description}</p>
                     </div>
@@ -76,7 +76,7 @@ export default function WorkSection() {
 
       <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="mono text-[9px] uppercase tracking-[.22em] text-white/25">Portfolio archive</p>
+          <p className="mono text-[11px] font-semibold uppercase tracking-[.14em] text-white/50">Portfolio archive</p>
           <p className="mt-2 text-sm text-white/45">{projects.length} documented projects, concepts and case studies.</p>
         </div>
         <Link href="/projects" className="ui-btn-secondary inline-flex w-fit items-center gap-3 rounded-full border border-white/15 px-5 py-3 text-sm text-white/70">Explore every project <span>↗</span></Link>

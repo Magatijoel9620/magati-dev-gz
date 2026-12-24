@@ -51,13 +51,13 @@ export default function LeadEnquiryForm() {
     }
   }
 
-  const fieldClass = "mt-2 w-full rounded-2xl border border-white/12 bg-black/25 px-4 py-3.5 text-sm text-white outline-none transition placeholder:text-white/25 focus:border-[#d7ff65]/60 focus:ring-2 focus:ring-[#d7ff65]/10";
-  const labelClass = "block text-xs font-medium tracking-wide text-white/70";
+  const fieldClass = "form-control mt-2 w-full rounded-2xl border border-white/12 bg-black/25 px-4 py-3.5 text-white outline-none transition placeholder:text-white/35 focus:border-[#d7ff65]/60 focus:ring-2 focus:ring-[#d7ff65]/10";
+  const labelClass = "form-label";
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6" aria-describedby="enquiry-privacy enquiry-status">
       <fieldset className="space-y-5">
-        <legend className="mb-1 text-xs font-medium uppercase tracking-[.14em] text-white/35">Your details</legend>
+        <legend className="form-legend">Your details</legend>
         <div className="grid gap-5 sm:grid-cols-2">
           <label className={labelClass}>
             Your name <span className="text-[#d7ff65]">*</span>
@@ -71,7 +71,7 @@ export default function LeadEnquiryForm() {
       </fieldset>
 
       <fieldset className="space-y-5">
-        <legend className="mb-1 text-xs font-medium uppercase tracking-[.14em] text-white/35">Project context</legend>
+        <legend className="form-legend">Project context</legend>
         <div className="grid gap-5 sm:grid-cols-2">
           <label className={labelClass}>
             Organisation <span className="font-normal text-white/30">(optional)</span>
@@ -97,7 +97,7 @@ export default function LeadEnquiryForm() {
       </div>
 
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p id="enquiry-privacy" className="max-w-md text-xs leading-5 text-white/35">Your details are used to respond to this enquiry. Please do not include passwords, payment details or other sensitive information.</p>
+        <p id="enquiry-privacy" className="form-helper max-w-md text-white/55">Your details are used to respond to this enquiry. Please do not include passwords, payment details or other sensitive information.</p>
         <button type="submit" disabled={state === "sending"} className="ui-btn-primary inline-flex shrink-0 items-center justify-center rounded-full bg-[#d7ff65] px-7 py-3.5 text-sm font-semibold text-[#08090a] disabled:cursor-wait disabled:opacity-60">
           {state === "sending" ? "Sending…" : "Send enquiry ↗"}
         </button>
@@ -105,7 +105,7 @@ export default function LeadEnquiryForm() {
       <p id="enquiry-status" role="status" aria-live="polite" className={`min-h-5 text-sm ${state === "error" ? "text-amber-200" : state === "success" ? "text-[#d7ff65]" : "text-white/45"}`}>
         {message}
       </p>
-      <p className="text-xs text-white/35">Prefer email? <a className="text-white/70 underline decoration-white/25 underline-offset-4 hover:text-[#d7ff65]" href="mailto:hempongroup@gmail.com?subject=Project%20enquiry%20%E2%80%94%20Hempon.dev">hempongroup@gmail.com</a></p>
+      <p className="form-helper text-white/55">Prefer email? <a className="text-white/70 underline decoration-white/25 underline-offset-4 hover:text-[#d7ff65]" href="mailto:hempongroup@gmail.com?subject=Project%20enquiry%20%E2%80%94%20Hempon.dev">hempongroup@gmail.com</a></p>
     </form>
   );
 }

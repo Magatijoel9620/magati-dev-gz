@@ -135,7 +135,7 @@ export default function ScreenshotGallery({
                   className={`object-contain transition duration-700 ${layout === "carousel" ? "" : "group-hover:scale-[1.015]"}`}
                 />
                 <span className="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/75 via-black/15 to-transparent p-4 pt-14 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">
-                  <span className="text-xs text-white/85">View full image</span>
+                  <span className="text-sm text-white/90">View full image</span>
                   <span aria-hidden="true" className="text-lg text-white/70">↗</span>
                 </span>
               </div>
@@ -167,7 +167,7 @@ export default function ScreenshotGallery({
               <button type="button" onClick={previous} className="ui-btn-icon absolute left-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full border border-white/15 bg-black/45 text-2xl text-white/80 backdrop-blur-md sm:left-5 sm:size-14" aria-label="Previous screenshot">‹</button>
               <button type="button" onClick={next} className="ui-btn-icon absolute right-2 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full border border-white/15 bg-black/45 text-2xl text-white/80 backdrop-blur-md sm:right-5 sm:size-14" aria-label="Next screenshot">›</button>
               <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 to-transparent p-5 pt-16">
-                <p className="text-xs text-white/60">Use the arrow keys to browse · Escape to close</p>
+                <p className="text-sm text-white/75">Use the arrow keys to browse · Escape to close</p>
               </div>
             </div>
 

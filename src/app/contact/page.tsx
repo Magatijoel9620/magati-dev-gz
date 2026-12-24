@@ -50,14 +50,14 @@ export default function ContactPage() {
             <p className="mt-7 max-w-lg text-base leading-7 text-white/50">Tell us what you are trying to build, improve or make easier. A little context helps us understand the work before recommending a next step.</p>
             <div className="mt-10 space-y-6 border-t border-white/10 pt-7">
               <div>
-                <p className="mono text-[10px] uppercase tracking-[.18em] text-white/30">Business enquiries</p>
+                <p className="mono text-[11px] font-semibold uppercase tracking-[.14em] text-white/50">Business enquiries</p>
                 <a href="mailto:hempongroup@gmail.com" className="ui-btn-text mt-2 inline-block text-lg text-white">hempongroup@gmail.com ↗</a>
               </div>
               <div>
-                <p className="mono text-[10px] uppercase tracking-[.18em] text-white/30">Founder correspondence</p>
+                <p className="mono text-[11px] font-semibold uppercase tracking-[.14em] text-white/50">Founder correspondence</p>
                 <a href="mailto:magatijoel@gmail.com" className="ui-btn-text mt-2 inline-block text-base text-white/70">magatijoel@gmail.com ↗</a>
               </div>
-              <p className="max-w-sm text-xs leading-5 text-white/35">For project enquiries, use the form or email above so the initial context stays together.</p>
+              <p className="max-w-sm text-sm leading-6 text-white/55">For project enquiries, use the form or email above so the initial context stays together.</p>
             </div>
           </div>
 

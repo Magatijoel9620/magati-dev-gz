@@ -13,8 +13,8 @@ export default function DisciplineMarquee() {
   return (
     <section aria-label="Hempon areas of work" className="overflow-hidden border-b border-white/10 bg-white/[.018] py-5">
       <div className="container mb-3 flex items-center justify-between">
-        <p className="eyebrow !text-[9px]">What we build</p>
-        <p className="mono text-[9px] uppercase tracking-[.16em] text-white/25">Across the product lifecycle</p>
+        <p className="eyebrow !text-[11px]">What we build</p>
+        <p className="mono text-xs uppercase tracking-[.1em] text-white/50">Across the product lifecycle</p>
       </div>
       <div className="marquee-mask">
         <div className="marquee-track">
