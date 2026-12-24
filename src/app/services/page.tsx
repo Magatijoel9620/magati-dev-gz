@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import ServiceCapabilityStack from "@/components/ServiceCapabilityStack";
+import DirectoryMarquee from "@/components/DirectoryMarquee";
+import { services } from "@/lib/services";
 
 export const metadata: Metadata = {
   title: "Services — Websites, Software, Mobile Apps & Automation",
@@ -24,6 +26,17 @@ export default function ServicesPage() {
         <p className="mt-8 max-w-2xl text-base leading-8 text-white/50 md:text-lg">We design and build digital experiences around the work that needs to get done. Explore the service areas, then start a conversation about the problem you want to solve.</p>
         <Link href="/contact" className="ui-btn-primary mt-8 inline-flex rounded-full bg-[#d7ff65] px-6 py-3 text-sm font-semibold text-black">Discuss a project ↗</Link>
       </header>
+      <div className="mb-10 md:mb-14">
+        <DirectoryMarquee
+          eyebrow="Service navigator"
+          context="Explore the areas of work"
+          ariaLabel="Service navigation"
+          items={services.map((service) => ({
+            label: service.title,
+            href: `/services/${service.slug}`,
+          }))}
+        />
+      </div>
       <ServiceCapabilityStack />
       <section className="container pb-24 md:pb-32"><div className="rounded-3xl border border-white/10 bg-[#111516] p-7 md:p-12"><p className="eyebrow">A useful starting point</p><h2 className="display mt-4 max-w-3xl text-4xl font-semibold leading-[.95] md:text-6xl">You don&apos;t need a complete brief to begin.</h2><p className="mt-5 max-w-xl text-sm leading-7 text-white/45">Share what is happening today, what you would like to improve and who the solution is for. We can clarify the scope together.</p><Link href="/contact" className="ui-btn-primary mt-8 inline-flex rounded-full bg-[#d7ff65] px-6 py-3 text-sm font-semibold text-black">Start a conversation ↗</Link></div></section>
       <SiteFooter />

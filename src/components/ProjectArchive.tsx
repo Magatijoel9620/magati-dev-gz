@@ -2,29 +2,43 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { projects } from "@/lib/data";
 import { getImageDimensions } from "@/lib/image-dimensions";
-
-const filters = [
-  { label: "All work", value: "All" },
-  { label: "Products", value: "Product" },
-  { label: "Client work", value: "Client work" },
-  { label: "Automation", value: "Automation" },
-  { label: "Starters", value: "Starter" },
-  { label: "Concepts", value: "Concept" },
-  { label: "Websites", value: "Website" },
-];
-
+import { getProjectArchiveFilterId, projectArchiveFilters } from "@/lib/project-archive";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function ProjectArchive() {
   const archiveRef = useRef<HTMLDivElement>(null);
-  const [activeFilter, setActiveFilter] = useState("All");
+  const [activeFilter, setActiveFilter] = useState<string>("All");
   const [query, setQuery] = useState("");
+
+  useEffect(() => {
+    const syncFilterFromHash = () => {
+      const hash = window.location.hash.slice(1);
+      const matchingFilter = projectArchiveFilters.find(
+        (filter) => getProjectArchiveFilterId(filter.value) === hash,
+      );
+      if (matchingFilter) {
+        setActiveFilter(matchingFilter.value);
+        setQuery("");
+      }
+    };
+
+    syncFilterFromHash();
+    window.addEventListener("hashchange", syncFilterFromHash);
+    return () => window.removeEventListener("hashchange", syncFilterFromHash);
+  }, []);
+
+  const selectFilter = (value: string) => {
+    setActiveFilter(value);
+    const nextHash = value === "All" ? "" : `#${getProjectArchiveFilterId(value)}`;
+    const nextUrl = `${window.location.pathname}${window.location.search}${nextHash}`;
+    window.history.replaceState(window.history.state, "", nextUrl);
+  };
 
   const visibleProjects = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
@@ -68,11 +82,12 @@ export default function ProjectArchive() {
     <>
       <div className="archive-controls">
         <div className="archive-filter-list" role="group" aria-label="Filter projects by type">
-          {filters.map((filter) => (
+          {projectArchiveFilters.map((filter) => (
             <button
               key={filter.value}
+              id={getProjectArchiveFilterId(filter.value)}
               type="button"
-              onClick={() => setActiveFilter(filter.value)}
+              onClick={() => selectFilter(filter.value)}
               aria-pressed={activeFilter === filter.value}
               className={`archive-filter ${activeFilter === filter.value ? "is-active" : ""}`}
             >
@@ -98,7 +113,7 @@ export default function ProjectArchive() {
 
       <div className="archive-results-line" aria-live="polite">
         <span>{visibleProjects.length} {visibleProjects.length === 1 ? "project" : "projects"}</span>
-        <span>{activeFilter === "All" ? "Across the portfolio" : filters.find((filter) => filter.value === activeFilter)?.label}</span>
+        <span>{activeFilter === "All" ? "Across the portfolio" : projectArchiveFilters.find((filter) => filter.value === activeFilter)?.label}</span>
       </div>
 
       {visibleProjects.length > 0 ? (

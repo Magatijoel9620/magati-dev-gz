@@ -321,6 +321,109 @@ html{scroll-padding-top:6.5rem}body{min-width:320px}a,button,input,select,textar
 .marquee-item i { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); opacity: .72; }
 @keyframes hempon-marquee { to { transform: translateX(-50%); } }
 
+/* Shared directory marquees — product, project-category and service navigation. */
+.directory-marquee {
+  position: relative;
+  border-block: 1px solid rgba(255,255,255,.075);
+  background: linear-gradient(90deg, rgba(255,255,255,.018), transparent 36%, rgba(255,255,255,.018));
+  padding-block: .55rem;
+}
+.directory-marquee-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .2rem;
+}
+.directory-marquee-heading .eyebrow { margin: 0; }
+.directory-marquee-context {
+  color: rgba(243,244,242,.42);
+  font-size: .68rem;
+  line-height: 1.5;
+  letter-spacing: .09em;
+  text-align: right;
+  text-transform: uppercase;
+}
+.directory-marquee-mask {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.directory-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: directory-marquee-scroll 42s linear infinite;
+  will-change: transform;
+}
+.directory-marquee-mask:hover .directory-marquee-track,
+.directory-marquee-mask:focus-within .directory-marquee-track,
+.directory-marquee-mask:active .directory-marquee-track {
+  animation-play-state: paused;
+}
+.directory-marquee-set {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: clamp(1.25rem, 3.2vw, 2.8rem);
+  padding-right: clamp(1.25rem, 3.2vw, 2.8rem);
+}
+.directory-marquee-link {
+  position: relative;
+  display: inline-flex;
+  min-height: 3.75rem;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: .55rem;
+  padding-inline: .1rem;
+  color: rgba(243,244,242,.62);
+  font-size: clamp(.875rem, 1vw, .95rem);
+  font-weight: 500;
+  letter-spacing: -.015em;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.directory-marquee-link::after {
+  width: .32rem;
+  height: .32rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--accent);
+  content: "";
+  opacity: .68;
+}
+.directory-marquee-link:hover,
+.directory-marquee-link:focus-visible {
+  color: var(--fg);
+}
+.directory-marquee-link:hover { text-decoration: underline; text-decoration-color: rgba(215,255,101,.65); text-underline-offset: .32em; }
+.directory-marquee-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: .25rem; }
+.directory-marquee-qualifier {
+  border: 1px solid rgba(215,255,101,.24);
+  border-radius: 999px;
+  padding: .18rem .42rem;
+  color: rgba(215,255,101,.82);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+@keyframes directory-marquee-scroll { to { transform: translateX(-50%); } }
+@media (max-width: 639px) {
+  .directory-marquee { padding-block: .45rem; }
+  .directory-marquee-heading { align-items: flex-start; flex-direction: column; gap: .12rem; margin-bottom: .1rem; }
+  .directory-marquee-context { font-size: .62rem; text-align: left; }
+  .directory-marquee-link { min-height: 3.25rem; font-size: .875rem; }
+  .directory-marquee-set { gap: 1.15rem; padding-right: 1.15rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .directory-marquee-mask { overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .directory-marquee-track { width: 100%; animation: none; transform: none; will-change: auto; }
+  .directory-marquee-set:first-child { width: 100%; flex-wrap: wrap; gap: .35rem 1.1rem; padding: .35rem 0; }
+  .directory-marquee-set[aria-hidden="true"] { display: none; }
+  .directory-marquee-link { min-height: 2.75rem; }
+}
+
 .selected-work-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .selected-work-card { display: block; height: 100%; }
 .selected-work-media {
@@ -462,6 +565,7 @@ html{scroll-padding-top:6.5rem}body{min-width:320px}a,button,input,select,textar
 .archive-controls { display: flex; flex-direction: column; gap: 1rem; }
 .archive-filter-list { display: flex; flex-wrap: wrap; gap: .45rem; }
 .archive-filter {
+  scroll-margin-top: 7rem;
   min-height: var(--control-height);
   border: 1px solid rgba(255,255,255,.1);
   border-radius: 999px;

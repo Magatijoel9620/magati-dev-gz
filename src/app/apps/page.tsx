@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { apps } from "@/lib/apps";
+import DirectoryMarquee from "@/components/DirectoryMarquee";
 
 export const metadata: Metadata = {
   title: "Products & Applications | Hempon.dev",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 export default function AppsPage() {
   return (
     <main className="grid-noise min-h-screen pt-28">
-      <div className="container py-10 md:py-16">
+      <div className="container pt-10 md:pt-16">
         <header className="max-w-4xl">
           <p className="eyebrow">Products & applications</p>
           <h1 className="display mt-4 text-6xl font-semibold leading-[.9] md:text-8xl">Digital products built around real workflows.</h1>
@@ -19,19 +20,22 @@ export default function AppsPage() {
             Explore product experiences, current release information, interface previews and practical user guides. Published products, web apps and design demos are identified clearly.
           </p>
         </header>
+      </div>
 
-        <div className="mt-12 flex flex-wrap gap-3 border-y border-white/10 py-5">
-          <span className="text-sm text-white/55">Explore the collection</span>
-          <span className="text-xs text-white/25">·</span>
-          <span className="text-sm text-white/55">Downloads</span>
-          <span className="text-xs text-white/25">·</span>
-          <span className="text-sm text-white/55">Web apps</span>
-          <span className="text-xs text-white/25">·</span>
-          <span className="text-sm text-white/55">Design demos</span>
-          <span className="text-xs text-white/25">·</span>
-          <span className="text-sm text-white/55">User guides</span>
-        </div>
+      <div className="mt-12">
+        <DirectoryMarquee
+          eyebrow="Explore the collection"
+          context="Products, web apps & design demos"
+          ariaLabel="Product and application navigation"
+          items={apps.map((app) => ({
+            label: app.name,
+            href: `/${app.slug}`,
+            qualifier: app.availabilityLabel === "Design demo" ? "Design demo" : undefined,
+          }))}
+        />
+      </div>
 
+      <div className="container pb-10 md:pb-16">
         <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {apps.map((app) => (
             <article key={app.slug} className="group flex min-w-0 flex-col overflow-hidden rounded-[1.7rem] border border-white/10 bg-[#101213] transition duration-300 hover:-translate-y-1 hover:border-white/20">
