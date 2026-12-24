@@ -86,7 +86,7 @@ export default function SiteNav() {
       className="site-nav-header"
       onFocusCapture={() => setHeaderHidden(false)}
     >
-      <div className="flex min-h-12 items-center justify-between gap-2 px-1 py-1 sm:gap-4 sm:px-2 lg:gap-8">
+      <div className="flex min-h-12 items-center justify-between gap-2 py-1 sm:gap-4 lg:gap-8">
         <Link
           href="/"
           aria-label="HEMPON.DEV home"
